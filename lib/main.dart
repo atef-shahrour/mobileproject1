@@ -12,7 +12,7 @@ class PayrollTaxApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      debugShowCheckedModeBanner: false, // Remove debug banner
+      debugShowCheckedModeBanner: false,
       home: PayrollCalculator(),
     );
   }
